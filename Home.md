@@ -91,4 +91,4 @@ int main()
     return 0;
 }
 ```
-![runResult](./images/runResult.png "runResult") 
+![runResult](https://github.com/jmlztf/c-code-sample/blob/master/images/runResult.png "runResult") 
