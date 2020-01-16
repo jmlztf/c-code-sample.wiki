@@ -3,7 +3,7 @@
 + 重载(Overload)针对同一作用域下的同名函数；
 + 覆盖(Override)和隐藏针对继承类之间的函数关系：
   + 覆盖(Override)针对**virtual函数** ，子类重新定义了相同函数名和相同参数列表的函数。
-  + 隐藏的函数，子类对象或指针无法调用父类对象的隐藏函数，父类对象或指针无法调用子类的隐藏函数！！！
+  + 隐藏的函数，子类函数对父类隐藏，父类函数对子类隐藏！！！
      + 隐藏发生在：
         + 子类定义了在父类中的同名函数且参数列表不同
         + 参数列表相同但父类函数不是virtual函数。"
@@ -20,14 +20,15 @@ public:
         cout << "create baseClass with a=" << m_a << endl;
     }
 
-    //被隐藏的基类函数，基类不可调用，只有父类对象或父类指针可以调用
-    //"setValue" with ONE parameter
+    //被隐藏的基类函数1，基类不可调用，只有父类对象或父类指针可以调用
+    //"setValue" with ONE parameter，因为基类定义了同名不同参的函数
     void setValue(int newV)
     {
         m_a = newV;
         cout << "call function baseClass:: setValue(a): a= " << m_a << endl;
     }
-
+    
+    //被隐藏的基类函数2，因为子类定义了同名同参的函数
     void NotVirtualFunction()
     {
         cout << "call function baseClass:: NotVirtualFunction" << endl;
