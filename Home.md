@@ -91,4 +91,4 @@ int main()
     return 0;
 }
 ```
-![runResult](./c-code-sample/images/runResult.png "runResult") 
+![runResult](./images/runResult.png "runResult") 
