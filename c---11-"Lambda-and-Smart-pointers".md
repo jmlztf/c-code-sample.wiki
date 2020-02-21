@@ -25,7 +25,7 @@ std::vector v {4, 5, 6};
 
 + 功能集 A lambda is a definition of unctionality that can be defined inside statesments and expressions.
 
-Or you can use it to define a function object!
+
 
 + definition
 
@@ -211,11 +211,11 @@ default_delete<int[]>()    //provided by unique_ptr
 
 + source: use unique_ptr in function as return type
 
-+ should use std::move()
+  + automatically called std::move() by compiler
 
 + sink: use unique_ptr in function as parameter type
 
-+ use = as usual; automatically called std::move() by compiler
+  + should use std::move()
 
 #### as class Members
 
