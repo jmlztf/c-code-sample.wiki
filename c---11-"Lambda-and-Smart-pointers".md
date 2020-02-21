@@ -1,5 +1,5 @@
 
-#Uniform Initialization in c++ 11 by common syntax {}
+# Uniform Initialization in c++ 11 by common syntax {}
 
 ```c++
 
@@ -17,7 +17,7 @@ std::vector v {4, 5, 6};
 
 ```
 
-#What's the Lambda
+# What's the Lambda
 
 + 函数对象 A lambda expression is a mechanism for specifying a function object.
 
@@ -41,19 +41,19 @@ Or you can use it to define a function object!
 
 + mutable 与[=]类似，但可以修改lambda 域外的变量
 
-#How to use it
+# How to use it
 
 + **use it as inline function**
 
 + use it as return type of a function
 
-#other
+# other
 
 + you can use decltype to use the type of Lambda
 
 + you can use std::function<> class template get functional type
 
-#example
+# example
 
 ```c++
 
@@ -129,7 +129,7 @@ std::sort(v.begin(), v.end(), [](int a, int b) { return abs(a)<abs(b); }); // no
 
 ```
 
-#Smart Pointers
+# Smart Pointers
 
 ## shared_ptr
 
@@ -145,7 +145,7 @@ std::sort(v.begin(), v.end(), [](int a, int b) { return abs(a)<abs(b); }); // no
 
 + use_count 可以返回其他指向相同对象的shared_ptr指针个数
 
-###自定义Deleter
+### 自定义Deleter
 
 ```c++
 
@@ -163,7 +163,7 @@ delete p;
 
 ```
 
-###处理数组
+### 处理数组
 
 ```c++
 
