@@ -1,7 +1,7 @@
 
 #Uniform Initialization in c++ 11 by common syntax {}
 
-```c++11
+```c++
 
 int i; //undefined value
 
